@@ -1,0 +1,11 @@
+data/
+.DS_Store
+__pycache__/
+*.egg-info
+.venv
+llm_calls.log
+
+*.py[oc]
+build/
+dist/
+wheels/
